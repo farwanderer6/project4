@@ -1,0 +1,1 @@
+/* Shared page behavior. No code yet. */
