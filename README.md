@@ -4,7 +4,7 @@ Personal portfolio website for the SITE 1101 (Principles of Information Systems)
 
 The site is a set of static pages built with HTML, CSS, and JavaScript. There is no build step and no framework. Open `index.html` in a browser to view the site locally.
 
-This repository currently contains the project skeleton only. Pages, layout, and content are added in later commits.
+The shared layout is in place: a dark page background, a navigation bar, and a footer. The main area of each page is still empty. Page content is added in later commits.
 
 ## Pages
 
@@ -30,8 +30,8 @@ Each HTML page links the same stylesheets and `js/main.js`. Navigation and foote
 
 ## Design notes
 
-The visual theme is a dark grey and black background. Those colors will be set in `css/variables.css` when the shared layout is built. The layout must work on desktop and mobile screens.
+The page background is dark grey (`#1c1c1c`). The header and footer are black. Both values live in `css/variables.css`. On narrow screens the page links sit behind a Menu button. From 48rem (768px) upward they sit in a horizontal bar.
 
 ## GitHub
 
-Version control is local for now. A GitHub remote is not configured yet. The navigation bar will link to the GitHub repository once that URL exists.
+The footer link currently points at `https://github.com/`. That is a placeholder until the real repository URL is available. Version control is still local only; this project does not have a GitHub remote yet.

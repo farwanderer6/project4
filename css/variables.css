@@ -1,1 +1,12 @@
-/* Theme values (colors, spacing, fonts). No rules yet. */
+:root {
+  --color-bg: #1c1c1c;
+  --color-surface: #000000;
+  --color-text: #f3f3f3;
+  --color-text-muted: #c4c4c4;
+  --color-border: #333333;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 2rem;
+  --font-sans: "Segoe UI", system-ui, sans-serif;
+  --max-width: 72rem;
+}
