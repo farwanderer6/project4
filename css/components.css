@@ -67,6 +67,24 @@
   color: var(--color-text-muted);
 }
 
+.about-section {
+  max-width: 48rem;
+}
+
+.about-section + .about-section {
+  margin-top: var(--space-lg);
+}
+
+.about-section h2 {
+  margin: 0 0 var(--space-sm);
+  font-size: 1.25rem;
+}
+
+.about-section p {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
 @media (min-width: 48rem) {
   .home-intro {
     grid-template-columns: minmax(0, 18rem) minmax(0, 1fr);

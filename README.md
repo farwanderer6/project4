@@ -4,7 +4,7 @@ Personal portfolio website for the SITE 1101 (Principles of Information Systems)
 
 The site is a set of static pages built with HTML, CSS, and JavaScript. There is no build step and no framework. Open `index.html` in a browser to view the site locally.
 
-The home page has a profile photo, a short course-project introduction, and links to About, Projects, and Resume. The Projects page contains image cards and short descriptions for Project 1, Hour of Code, and Robotics. The About and Resume pages are still empty.
+The home page has a profile photo, a short course-project introduction, and links to About, Projects, and Resume. The About page contains the provided background and course qualification, with a link to the certificate. The Projects page contains image cards and short descriptions for Project 1, Hour of Code, and Robotics. The Resume page is still empty.
 
 ## Pages
 
@@ -25,6 +25,7 @@ The home page has a profile photo, a short course-project introduction, and link
 | `css/components.css` | Reusable pieces used on more than one page, such as buttons and cards. |
 | `js/main.js` | Behavior shared by every page, starting with the mobile navigation menu. |
 | `assets/images/` | The profile photo and three project photos supplied for the portfolio. |
+| `assets/certificates/` | Course certificates linked from the About page. |
 
 Each HTML page links the same stylesheets and `js/main.js`. Navigation and footer markup is repeated in each page because a static site has no server to insert a shared fragment. The appearance of those regions is still defined once, in `css/layout.css`.
 
