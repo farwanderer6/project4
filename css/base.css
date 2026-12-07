@@ -23,3 +23,17 @@ a {
   outline: 2px solid var(--color-text);
   outline-offset: 2px;
 }
+
+h1 {
+  margin: 0 0 var(--space-md);
+  font-size: 2rem;
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.lead {
+  margin: 0;
+  max-width: 40rem;
+  color: var(--color-text-muted);
+  font-size: 1.125rem;
+}

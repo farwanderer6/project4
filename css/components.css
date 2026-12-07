@@ -1,1 +1,43 @@
-/* Reusable components such as buttons and cards. No rules yet. */
+.home-intro {
+  display: grid;
+  gap: var(--space-lg);
+  align-items: center;
+}
+
+.profile-photo {
+  display: block;
+  width: min(100%, 18rem);
+  height: auto;
+  border: 1px solid var(--color-border);
+}
+
+.card-list {
+  list-style: none;
+  margin: var(--space-lg) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-md);
+}
+
+.card {
+  display: block;
+  padding: var(--space-lg) var(--space-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.card:hover {
+  border-color: var(--color-text-muted);
+}
+
+@media (min-width: 48rem) {
+  .home-intro {
+    grid-template-columns: minmax(0, 18rem) minmax(0, 1fr);
+  }
+
+  .card-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

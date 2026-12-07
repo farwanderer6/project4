@@ -4,7 +4,7 @@ Personal portfolio website for the SITE 1101 (Principles of Information Systems)
 
 The site is a set of static pages built with HTML, CSS, and JavaScript. There is no build step and no framework. Open `index.html` in a browser to view the site locally.
 
-The shared layout is in place: a dark page background, a navigation bar, and a footer. The main area of each page is still empty. Page content is added in later commits.
+The home page has a profile photo, a short course-project introduction, and links to About, Projects, and Resume. Those three pages are still empty.
 
 ## Pages
 
@@ -24,7 +24,7 @@ The shared layout is in place: a dark page background, a navigation bar, and a f
 | `css/layout.css` | Page shell: navigation bar, footer, and desktop/mobile layout. |
 | `css/components.css` | Reusable pieces used on more than one page, such as buttons and cards. |
 | `js/main.js` | Behavior shared by every page, starting with the mobile navigation menu. |
-| `assets/images/` | Images and icons. Empty until real files are added. |
+| `assets/images/` | The profile photo and three project photos supplied for the portfolio. |
 
 Each HTML page links the same stylesheets and `js/main.js`. Navigation and footer markup is repeated in each page because a static site has no server to insert a shared fragment. The appearance of those regions is still defined once, in `css/layout.css`.
 
