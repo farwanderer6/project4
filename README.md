@@ -4,7 +4,7 @@ Personal portfolio website for the SITE 1101 (Principles of Information Systems)
 
 The site is a set of static pages built with HTML, CSS, and JavaScript. There is no build step and no framework. Open `index.html` in a browser to view the site locally.
 
-The home page has a profile photo, a short course-project introduction, and links to About, Projects, and Resume. The About page contains the provided background and course qualification, with a link to the certificate. The Projects page contains image cards and short descriptions for Project 1, Hour of Code, and Robotics. The Resume page is still empty.
+The home page has a profile photo, a short course-project introduction, and links to About and Projects. The About page contains the provided background and course qualification, with a link to the certificate. The Projects page contains image cards and short descriptions for Project 1, Hour of Code, and Robotics.
 
 ## Pages
 
@@ -13,7 +13,6 @@ The home page has a profile photo, a short course-project introduction, and link
 | `index.html` | Home page. Browsers open this file by default. |
 | `about.html` | About page. |
 | `projects.html` | Projects page. |
-| `resume.html` | Optional interactive resume. Left in the project so it can be added later without rearranging the site. |
 
 ## Folders
 
