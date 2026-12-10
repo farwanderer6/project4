@@ -30,7 +30,7 @@ Each HTML page links the same stylesheets and `js/main.js`. Navigation and foote
 
 ## Design notes
 
-The page background is dark grey (`#1c1c1c`). The header and footer are black. Both values live in `css/variables.css`. On narrow screens the page links sit behind a Menu button. From 48rem (768px) upward they sit in a horizontal bar.
+The page uses a dark charcoal background with subtle teal accents; theme values live in `css/variables.css`. On narrow screens the page links sit behind a Menu button. From 48rem (768px) upward they sit in a horizontal bar.
 
 ## GitHub
 

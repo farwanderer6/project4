@@ -10,13 +10,23 @@ body {
   display: flex;
   flex-direction: column;
   font-family: var(--font-sans);
-  background: var(--color-bg);
+  background:
+    radial-gradient(ellipse at 12% 0%, rgb(112 225 193 / 12%), transparent 34rem),
+    radial-gradient(ellipse at 92% 42%, rgb(111 129 255 / 8%), transparent 38rem),
+    var(--color-bg);
+  background-attachment: fixed;
   color: var(--color-text);
   line-height: 1.5;
 }
 
 a {
   color: inherit;
+  text-decoration-color: var(--color-accent);
+  text-underline-offset: 0.2em;
+}
+
+a:hover:not(.card) {
+  color: var(--color-accent);
 }
 
 :focus-visible {
@@ -25,15 +35,26 @@ a {
 }
 
 h1 {
-  margin: 0 0 var(--space-md);
-  font-size: 2rem;
-  font-weight: 650;
+  margin: 0 0 var(--space-lg);
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  font-weight: 750;
+  letter-spacing: -0.045em;
   line-height: 1.2;
+}
+
+h1::after {
+  display: block;
+  width: 3.5rem;
+  height: 0.25rem;
+  margin-top: var(--space-md);
+  border-radius: 999px;
+  background: var(--color-accent);
+  content: "";
 }
 
 .lead {
   margin: 0;
   max-width: 40rem;
   color: var(--color-text-muted);
-  font-size: 1.125rem;
+  font-size: clamp(1.125rem, 2vw, 1.375rem);
 }

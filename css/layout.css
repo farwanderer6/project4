@@ -1,12 +1,14 @@
 .site-header,
 .site-footer {
-  background: var(--color-surface);
+  background: rgb(0 0 0 / 82%);
   border-color: var(--color-border);
   border-style: solid;
+  backdrop-filter: blur(14px);
 }
 
 .site-header {
   border-width: 0 0 1px;
+  border-image: linear-gradient(90deg, transparent, var(--color-accent), transparent) 1;
 }
 
 .header-inner,
@@ -27,6 +29,7 @@
   padding: var(--space-md) 0;
   font-weight: 650;
   text-decoration: none;
+  letter-spacing: 0.04em;
 }
 
 .nav-toggle {
@@ -62,6 +65,7 @@
 
 .site-nav a[aria-current="page"] {
   text-decoration: underline;
+  text-decoration-color: var(--color-accent);
   text-underline-offset: 0.25rem;
 }
 
@@ -69,11 +73,12 @@
   flex: 1;
   width: min(var(--max-width), 100%);
   margin: 0 auto;
-  padding: var(--space-lg) var(--space-md);
+  padding: clamp(2.5rem, 7vw, 5rem) var(--space-md);
 }
 
 .site-footer {
   border-width: 1px 0 0;
+  border-image: linear-gradient(90deg, transparent, var(--color-accent), transparent) 1;
 }
 
 .footer-inner {
@@ -88,6 +93,11 @@
 .footer-inner p {
   margin: 0;
   color: var(--color-text-muted);
+}
+
+.footer-inner p:nth-child(2) {
+  color: var(--color-accent);
+  font-weight: 600;
 }
 
 @media (min-width: 48rem) {

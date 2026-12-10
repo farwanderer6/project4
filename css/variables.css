@@ -1,9 +1,11 @@
 :root {
-  --color-bg: #1c1c1c;
+  --color-bg: #181b22;
   --color-surface: #000000;
   --color-text: #f3f3f3;
   --color-text-muted: #c4c4c4;
   --color-border: #333333;
+  --color-accent: #70e1c1;
+  --color-panel: #20242d;
   --space-sm: 0.5rem;
   --space-md: 1rem;
   --space-lg: 2rem;
